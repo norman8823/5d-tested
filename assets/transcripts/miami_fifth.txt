@@ -1,0 +1,138 @@
+North Miami Avenue Assemblage Portfolio: First-Look Summary Bottom line: This is an unpriced, two-
+site multifamily assemblage in Miami's Little River / Little Haiti corridor, marketed primarily as
+a land-banking and redevelopment play dressed up with in-place income. The 48-unit income stream is
+real but modest, and the broker's pro forma NOI of $535K excludes the SFR and vacant lot entirely.
+The real thesis here is zoning optionality and Live Local Act upside, which means your underwriting
+needs to price both the income and the land separately.
+
+
+The Asset
+
+Two-site portfolio, not one contiguous parcel. The deal is structured as two discrete assemblages:
+
+• Assemblage 1 (77th Street Node): 1.26 acres, zoned T5-R, carrying the bulk of the residential
+     units
+• Assemblage 2 (55th Street Node): 0.5 acres, zoned T4-R
+• Combined: ~22,800 SF of livable area across 48 multifamily units, one SFR, and one vacant lot
+• Built 1952/1965, so expect deferred capex and systems risk on any hold strategy
+
+Occupancy is solid but not exceptional. 92% occupied as of February 2026, with zero gain-to-lease,
+meaning in-place rents are essentially at market. There is no embedded rent upside from below-
+market leases.
+
+
+The Unit Mix and Rents
+
+The portfolio is heavily studio-weighted, which is a concentration risk worth flagging:
+
+ TYPE                                           UNITS                AVG SF                       IN-PLACE RENT                        RENT/SF
+
+
+ Studio (0BR/1BA)                                    30                    401                                 $1,367                     $3.41
+
+ 1BR/1BA                                             17                    520                                 $1,585                     $3.05
+
+ 2BR/1BA                                              1                    450                                 $2,000                     $4.44
+
+ Total MF                                            48              444 avg                            $1,458 avg                        $3.28
+
+
+30 of 48 units are studios, generating $69,969/month in total MF rent. The SFR at $2,500/month and
+the vacant lot at an assumed $3,000/month are excluded from the pro forma entirely, so the broker's
+NOI understates total income by roughly $66K/year.
+
+
+The Pro Forma (C&W, MF Only)
+
+The pro forma covers only the 48 MF units. Key line items:
+
+ LINE                                                                                                                                   YEAR 1
+
+
+ Gross Potential Rent                                                                                                                  $877,204
+
+
+ LINE                                                                                                                   YEAR 1
+
+
+ Vacancy                                                                                                              ($43,860)
+
+ Write-Offs                                                                                                            ($4,386)
+
+ Total Operating Income                                                                                                $887,272
+
+ Real Estate Taxes                                                                                                     $145,910
+
+ Property Insurance                                                                                                     $28,800
+
+ Utilities (total)                                                                                                      $53,617
+
+ Repairs & Maintenance                                                                                                  $43,200
+
+ Property Management (5%)                                                                                               $44,364
+
+ Capital Reserves                                                                                                       $12,000
+
+ G&A + Advertising                                                                                                      $24,000
+
+ Total OpEx                                                                                                            $351,891
+
+ NOI                                                                                                                   $535,381
+
+
+The 5-year NOI ramp runs $535K to $611K, implying roughly 3.3% annual NOI growth. No explicit rent
+growth or expense growth assumptions are disclosed, which is a gap you should push the broker on.
+
+Key flags on the pro forma:
+
+• Gross potential grows from $877K to $990K over 5 years, implying ~3% annual rent growth, which is
+  below the submarket's recent 5-year average of ~5.8% but arguably more defensible for
+  underwriting
+• No T-12 actuals are provided. You are underwriting entirely off a broker-constructed pro forma
+  with no historical verification
+• Taxes at $145,910 are the single largest expense line. In Florida, a sale triggers reassessment,
+  so you need to model the post-close tax burden independently, not rely on this figure
+• Reserves at $12,000 ($250/unit) are thin for 1950s/60s vintage stock
+
+
+The Real Thesis: Zoning and Live Local
+
+This is where the deal gets interesting, and where the risk is concentrated. By-right: 65 DU/acre
+by right, up to 5 stories. On the combined ~1.76 acres, that's roughly 114 units by-right before
+any incentive program.
+
+Live Local Act: up to 1,000 DU/acre and height matching the tallest building within one mile, with
+FAR up to 150% of maximum permitted. This is the headline number the seller is selling, but the
+caveat is critical: Live Local requires affordability set-asides and compliance with non-Live Local
+zoning standards. The density headline is theoretical; the practical buildable count depends on
+setbacks, open space, and the affordability mix you're willing to accept.
+
+Magic City proximity is cited as a catalyst, but Magic City is still a master-planned
+redevelopment, not a delivered project. Execution risk on the neighborhood catalyst is real.
+
+
+Market Context
+
+Submarket occupancy has averaged 95.9% over five years, and effective rents have grown ~5.8%
+annually. Supply is measured: ~2,500 units delivered since 2020, with 1,800 more in planning. The
+institutional rent comps (Kavista, Navette, Adela, Boulevard) are all larger, newer assets at
+$2.62–$3.79/SF, well above the in-place $3.28/SF on studios here, which suggests the vintage and
+unit size are already at or near the ceiling for this product type.
+
+
+What to Nail Down Before You Underwrite
+
+1. Pricing. The OM is unpriced. Get the ask from the broker before you spend time on a full model.
+2. T-12 actuals. No historical financials are provided. Request them. The pro forma is broker-
+   constructed with no verification anchor.
+3. Post-sale tax reassessment. Florida's reassessment on sale will almost certainly push the
+   $145,910 tax line materially higher. Run your own estimate.
+4. SFR and vacant lot income. Add the $2,500/month SFR and $3,000/month lot assumption back into
+   your model. That's ~$66K/year the broker excluded.
+5. Live Local feasibility. Get a zoning attorney's read on realistic buildable density given the
+   affordability set-aside requirement and the non-Live Local standards. The 1,000 DU/acre headline
+   is not your underwriting number.
+6. Capex. 1952/1965 vintage with $250/unit reserves is a red flag. Commission a PCA or at minimum
+   get a deferred maintenance estimate before you bid.
+7. Two-site structure. Confirm whether the sites must be acquired together or can be purchased
+   separately, and whether there are any title or encumbrance issues on the individual parcels.

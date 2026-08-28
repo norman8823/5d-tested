@@ -1,0 +1,50 @@
+FOLLOW-UP     PROMPT
+
+  “summarize the in-place rent roll and confirm it ties to the stated occupancy”
+
+
+In-place rent roll
+
+ UNIT TYPE           UNITS        AVG SF       TOTAL SF               RENT/UNIT       RENT/SF               OCCUPIED    MONTHLY (OCC.)
+
+
+ Studio                  30          401          12,037                  $1,367           $3.41                   26          $35,542
+
+ 1BR/1BA                 17          520           8,840                  $1,585           $3.05                   17          $26,945
+
+ 2BR/1BA                  1          450               450                $2,000           $4.44                    1           $2,000
+
+ Total                   48          444          21,327                  $1,458           $3.28                   44          $64,487
+
+
+Non-multifamily (excluded from pro forma): 1 SFH at $2,500/mo occupied, 1 vacant lot at an assumed
+$3,000/mo.
+
+
+Tie-out
+
+Occupancy ties. 44 of 48 = 91.7%, rounds to the stated 92%. All four vacancies sit in the studio
+pool. Parcel-level counts also tie cleanly — Assemblage 1 is 17 studios + 13 1BR + 1 2BR = 31;
+Assemblage 2 is 13 studios + 4 1BR = 17. Livable area ties too: 21,327 SF multifamily + 1,467 SF
+SFH = 22,794.
+
+The lease rent column does not tie. The unit mix table shows $69,969/mo under both “Market Rent”
+and “Lease Rent,” but the lease side is only 44 units. It should be $64,487. They carried the 48-
+unit figure into the occupied column. The weighted average in that same row ($1,466 vs. $1,458
+market) is correctly computed on 44 units — so the table is internally inconsistent with itself.
+Overstatement: ~$5,482/mo, ~$65,800/yr.
+
+Two more things to correct in your model:
+
+Year 1 has growth baked in. Scheduled Market Rent of $881,612 is $69,969 × 12 × 1.05. The “C&W Pro
+Forma” column is not current rents — it's current rents trended 5%. Your true annualized in-place
+gross potential is $839,628, and actual collected is ~$773,800.
+
+Vacancy is underwritten below actual. The pro forma applies 5.0% vacancy against a property running
+92% occupied. Combined with the trended rents and the phantom $5,482/mo, the Year 1 revenue line is
+optimistic by roughly $100–110k before you touch the tax reassessment issue.
+
+
+Flag for the broker: the 2BR at 450 SF is smaller than the 1BR at 520 SF and barely larger than a
+401 SF studio, at $4.44/SF. Either a data error or an unusual unit — one unit, so immaterial to
+value, but it's a tell about how carefully the rent roll was assembled.

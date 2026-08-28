@@ -1,0 +1,137 @@
+Meridian Point Office Center — Rent Roll Summary 4400 Meridian Point Pkwy, Building A | As of
+August 1, 2026
+
+PORTFOLIO          SNAPSHOT
+
+ METRIC                                                                                  VALUE
+
+
+ Total RSF                                                                               88,510 SF
+
+ Occupied RSF                                                                            83,700 SF
+
+ Vacant RSF                                                                              4,810 SF
+
+ Occupancy Rate                                                                          94.6%
+
+ Total Annual Base Rent (leased)                                                         $2,742,848
+
+ Average Rent PSF (occupied)                                                             $32.77/SF
+
+ WALT (by RSF)                                                                           1.52 years
+
+
+TENANT      ROSTER
+
+ SUITE        TENANT                             USE                   RSF     RENT PSF        ANNUAL RENT            LEASE END      STATUS
+
+
+ 101          Harlan & Voss LLP                  Office           4,820             $34.50              $166,290      May 2027       Leased
+
+ 105          Meridian Dental Group              Retail           2,150             $41.00               $88,150      Dec 2028       Leased
+
+ 110          Pressed Cafe                       Retail           1,380             $38.75               $53,475      Aug 2026       Imminent
+
+ 120          Vacant — Former Sub Shop           Retail           1,610                  —                       —    —              Vacant
+
+ 201          Kestrel Analytics Inc.             Office           8,930             $31.25              $279,063      Feb 2029       Leased
+
+ 210          Northbridge Consulting             Office           5,440             $33.00              $179,520      Mar 2026       Expired
+
+ 215          Vacant — Suite 215                 Office           3,200                  —                       —    —              Vacant
+
+ 220          Alden Wealth Partners              Office           4,110             $36.50              $150,015      Jun 2027       Leased
+
+ 301          Solara Health Diagnostics          Office          12,480             $29.75              $371,280      Oct 2028       Leased
+
+ 310          Bright Path Pediatrics             Office           6,250             $32.00              $200,000      Sep 2026       Imminent
+
+ 320          Tandem Creative Studio             Office           3,870             $30.50              $118,035      Dec 2028       Leased
+
+ 401          Foundry Capital Advisors           Office           9,640             $35.00              $337,400      Apr 2030       Leased
+
+ 410          Redline Logistics Corp.            Office           7,320             $30.00              $219,600      Aug 2027       Leased
+
+ 420          Ashgrove Insurance Group           Office           5,580             $33.75              $188,325      May 2026       Expired
+
+ 501          Verity Legal Services              Office           6,980             $34.00              $237,320      Jan 2027       Leased
+
+ 510          Bellcrest Architecture             Office           4,750             $32.50              $154,375      May 2029       Leased
+
+
+USE     MIX
+
+ USE                                         TENANTS                                 RSF                                  ABR      AVG PSF
+
+
+ Office                                              12                      80,170 SF                        $2,601,222            $32.45
+
+ Retail                                                2                      3,530 SF                             $141,625         $40.12
+
+
+Retail commands a meaningful premium over office at ~$7.67/SF, though it represents only 4.2% of
+occupied area.
+
+TOP     5   TENANTS    BY   ABR
+
+ TENANT                                                           SUITE                                                   ABR   % OF TOTAL
+
+
+ Solara Health Diagnostics                                        301                                              $371,280          13.5%
+
+ Foundry Capital Advisors                                         401                                              $337,400          12.3%
+
+ Kestrel Analytics Inc.                                           201                                              $279,063          10.2%
+
+ Verity Legal Services                                            501                                              $237,320           8.7%
+
+ Redline Logistics Corp.                                          410                                              $219,600           8.0%
+
+
+The top three tenants alone account for 36.0% of ABR, which is a meaningful concentration risk,
+particularly given Kestrel's 2029 expiry and Solara's 2028 expiry.
+
+LEASE       EXPIRY    SCHEDULE
+
+ YEAR                 LEASES            RSF ROLLING               ABR ROLLING         TENANTS
+
+
+ 2026                       4              18,650 SF                     $621,320     Pressed Cafe, Northbridge*, Bright Path,
+                                                                                      Ashgrove*
+
+ 2027                       4              23,230 SF                     $773,225     Harlan & Voss, Alden Wealth, Redline, Verity
+                                                                                      Legal
+
+ 2028                       3              18,500 SF                     $577,465     Meridian Dental, Solara Health, Tandem Creative
+
+ 2029                       2              13,680 SF                     $433,438     Kestrel Analytics, Bellcrest Architecture
+
+ 2030                       1               9,640 SF                     $337,400     Foundry Capital Advisors
+
+
+* Already expired — see flags below.
+
+KEY     FLAGS
+
+Two leases have already expired and are not yet resolved:
+
+Northbridge Consulting (Suite 210) expired 31 March 2026, representing 5,440 SF and $179,520 ABR.
+The rent roll still shows them as “Leased.”
+
+Ashgrove Insurance Group (Suite 420) expired 31 May 2026, representing 5,580 SF and $188,325 ABR.
+Same status issue. Together these two represent 11,020 SF and $367,845 of ABR in an unresolved
+state — whether they are holding over, in negotiation, or vacating needs to be confirmed.
+
+Two more leases expire within 35 days:
+
+Pressed Cafe (Suite 110) expires 31 August 2026 (5 days from today), 1,380 SF. Bright Path
+Pediatrics (Suite 310) expires 30 September 2026 (35 days), 6,250 SF.
+
+WALT of 1.52 years is very short. With four leases already expired or expiring imminently, and
+another four rolling in 2027, the building faces significant re-leasing pressure over the next 12
+to 18 months. If the two expired leases are not renewed, true occupancy drops to ~82.1% and ABR
+falls by roughly $368K.
+
+
+Two vacant suites (120 and 215) total 4,810 SF of current vacancy. The rent roll carries notional
+market rents against these units but no lease terms, so they are not contributing to income.

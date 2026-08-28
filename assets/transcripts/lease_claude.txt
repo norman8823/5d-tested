@@ -1,0 +1,62 @@
+168 pages — large, but has a text layer. Let me extract text and pull the key economic/operative
+terms (parties, premises, term dates, rent, extension rights, etc.).
+
+RAN   5   COMMANDS       ·   1   NOTE
+
+
+Current lease expiration: April 30, 2024 — set by the Third Amendment (extending the original Feb
+28, 2021 expiration). One 5-year extension option remains (Article 28), which if exercised would
+run to April 30, 2029 at Market Rate + 3%/year. Nothing in these four documents shows whether that
+option was exercised — if it was, a later amendment/notice would govern and isn't in this set.
+
+ TERM                   ORIGINAL LEASE (3/27/13)              CURRENT POSITION                          CHANGED BY
+
+
+ Premises (RSF)         61,591 RSF (2nd floor +               123,210 RSF (entire                       2nd Amdt (+8,164 RSF,
+                        part 1st floor)                       building)                                 →69,755); 3rd Amdt (+Bluebird
+                                                                                                        Premises, →123,210, eff.
+                                                                                                        1/1/2023)
+
+ Tenant's Share         49.99%                                100%                                      2nd Amdt (→56.61%); 3rd Amdt
+                                                                                                        (→100%)
+
+ Rent Commencement      Formula: when $3M abatement           Feb 12, 2014 (fixed)                      1st Amdt
+ Date                   fully applied
+
+ Base Term expiration   Formula: last day of month            April 30, 2024                            1st Amdt fixed it at
+                        of 7th anniv. of RCD                                                            2/28/2021; 3rd Amdt extended
+                                                                                                        to 4/30/2024
+
+ Extension right        One 5-yr option (Art. 28)             One 5-yr option remains,                  3rd Amdt
+                                                              exercisable from 4/30/2024;
+                                                              Bluebird Lease's separate
+                                                              extension right eliminated
+
+ Base Rent              $56.00/RSF escalating to              Per Schedule 1: $78.83–                   2nd Amdt added expansion-
+                        $68.87 by 2021 (61,591 RSF            $81.20/RSF through 4/2024,                space rent table; 3rd Amdt
+                        only)                                 applied to 123,210 RSF from               replaced with Schedule 1
+                                                              1/1/2023                                  covering full expanded
+                                                                                                        premises
+
+ Storage Space          2,325 SF                              100% of building's storage/               2nd Amdt (→2,633 SF, 56.61%
+                                                              shared space                              share); 3rd Amdt (→100%)
+
+ Parking                40 garage + 21 surface                Up to 122 spaces (79 garage               2nd Amdt (+5 garage/+3
+                        spaces                                + 43 surface)                             surface, →45/24); 3rd Amdt
+                                                                                                        (→79/43, full-building
+                                                                                                        allocation)
+
+ Security Deposit       $1,724,548.02                         $1,771,009 (covers FMI +                  3rd Amdt
+ (LC)                                                         Bluebird Lease jointly)
+
+ TI Allowance           $150/RSF (+$20/RSF                    Additive, not superseding                 2nd Amdt added $125/RSF
+                        optional) = ~$9.24M+$1.23M,                                                     ($1,020,500) for Expansion
+                        original premises only                                                          Space; 3rd Amdt added
+                                                                                                        $2,500,000 for Premises/
+                                                                                                        Bluebird Premises/Lobby Area
+
+
+One flag: the Base Rent schedule (Schedule 1) only runs through April 2024 — it doesn't price the
+extension period. If the extension option was exercised, rent resets to Market Rate, which requires
+a determination mechanism not included in these four documents. Worth confirming whether a Fourth
+Amendment or extension notice exists before relying on the 4/30/2024 date as final.

@@ -1,0 +1,54 @@
+This reads like a land-banking/optionality pitch dressed as a stabilized multifamily deal. A few
+things to sort out before you underwrite it seriously:
+
+It's not really one assemblage — it's two unrelated micro-sites. Assemblage 1 (77th St, 1.26 acres,
+5 parcels, T5-R, 31 units) and Assemblage 2 (55th St, 0.5 acres, 3 parcels, T4-R, 17 units) are
+miles apart. Calling this a “portfolio” is fine, but don't underwrite it as a single redevelopment
+play — you're buying two separate deals with separate exit logic. 0.5 acres in particular is
+subscale for anything beyond a small by-right building; don't let the combined 48-unit headline
+number imply scale that doesn't exist on either site individually.
+
+No price is disclosed in this OM. First call to the brokers. Everything else is directional until
+you have basis and can back into a cap rate.
+
+The in-place income story and the redevelopment story contradict each other. Gain/(loss) to lease
+is 0.0% — their own numbers say rents are already at market. So where's the value-add? The pitch
+leans on Live Local Act density/height/FAR upside and renderings of 8-story towers, but there's no
+entitlement in hand, no stated construction budget, no confirmation the Live Local affordability
+set-aside pencils. That's a real option, but it's speculative — price it as one, don't let the
+massing renderings anchor your view of in-place value.
+
+The vacant lot's $3,000/mo “rent” is fabricated, not contractual. It's explicitly an assumption
+(“assumed to rent for”). Strip it from any income you underwrite unless you're independently
+comfortable with that number.
+
+Rent comps are doing selling work, not comping work. The “Institutional Rent Comparables” (Kavista,
+Navette, Adela, The Boulevard) are 2015–2024 tower/podium product at $2–5k rents — irrelevant to
+comping 1952/1965 studio walk-ups. The real comp set is the 26-property “Rent Comparables” table
+further back, and even those studio ($1,440) and 1BR ($1,642) averages run below what this property
+is already achieving ($1,367 and $1,585 respectively, but at much smaller unit sizes — check $/SF,
+not just $/unit). Worth asking whether their own market rent assumption is inflated relative to the
+real comp set.
+
+Diligence items to chase before you build a model:
+
+• Actual T-12, not pro forma — occupancy is 92% (44/48), confirm trailing collections and
+  delinquency, not just physical occupancy.
+
+
+• Real estate taxes will very likely reassess on sale in Florida — the $145,910 tax line is almost
+   certainly based on current (below-market) assessed value, not post-closing basis. This is usually
+   the single biggest pro forma miss on Florida value-add deals.
+• Deferred maintenance / condition reports on 1952 and 1965 vintage buildings — $250/unit capital
+   reserve is a placeholder, not a number based on inspection.
+• Confirm the property management fee (5%) and G&A assumptions are market for a dispersed 48-unit,
+   2-node asset — small scattered-site multifamily typically runs higher opex per unit than this pro
+   forma shows.
+• Financing: agency/GSE debt generally wants larger, single-site stabilized assets. An 8-parcel, 2-
+   node, sub-50-unit portfolio may push you toward bridge or local balance-sheet debt, which changes
+   your return math.
+
+Bottom line: underwrite the in-place multifamily income on its own conservative merits (with real
+taxes, real capex reserves, no vacant-lot rent), and treat the Live Local/upzoning story as a call
+option with a cost basis of zero and highly uncertain strike. Don't let the renderings blend into
+your base case.

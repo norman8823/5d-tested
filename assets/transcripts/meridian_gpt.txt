@@ -1,0 +1,115 @@
+This rent roll has good headline occupancy but meaningful near-term rollover risk, and there are a
+couple of data-quality issues I would resolve before underwriting off it.
+
+SNAPSHOT      —   MERIDIAN    POINT     OFFICE      CENTER
+
+ METRIC                                                                                 RENT ROLL
+
+
+ Total RSF                                                                              88,510 SF
+
+ Occupied RSF                                                                           83,700 SF
+
+ Vacant RSF                                                                             4,810 SF
+
+
+ METRIC                                                                              RENT ROLL
+
+
+ Reported occupancy                                                                  94.6%
+
+ Vacant suites                                                                       2
+
+ Leased tenants                                                                      14
+
+ Actual occupied base rent                                                           $2.743MM/year
+
+ Weighted avg. occupied rent                                                         $32.77/SF
+
+
+The two vacancies are Suite 120 — 1,610 SF retail and Suite 215 — 3,200 SF office, so vacancy is
+fairly fragmented rather than one giant block.
+
+
+The big issue: rollover
+
+The building may say 94.6% occupied, but the lease schedule is much weaker than that number
+initially suggests. As of the August 1, 2026 rent roll:
+
+ TENANT                                                     RSF    LEASE EXP.                                       RENT/SF
+
+
+ Northbridge Consulting                                 5,440      3/31/26 — already expired                         $33.00
+
+ Ashgrove Insurance                                     5,580      5/31/26 — already expired                         $33.75
+
+ Pressed Cafe                                           1,380      8/31/26                                           $38.75
+
+ Bright Path Pediatrics                                 6,250      9/30/26                                           $32.00
+
+
+That's 18,650 SF, or 21.1% of the entire building, whose contractual lease expiration is either
+already past or occurs within 60 days of the rent-roll date. Those tenants represent about $621k of
+annual base rent.
+
+More importantly, the file still calls Northbridge and Ashgrove “Leased” despite their lease
+expiration dates having passed. Before underwriting, I'd immediately ask: have these tenants
+renewed, gone month-to-month, exercised options, or is the rent roll simply stale? That answer
+could materially change the economics.
+
+
+Then comes another rollover wave in 2027
+
+Four more leases expire by August 2027:
+
+• Verity Legal — 6,980 SF, Jan. 2027
+• Harlan & Voss — 4,820 SF, May 2027
+• Alden Wealth — 4,110 SF, June 2027
+• Redline Logistics — 7,320 SF, Aug. 2027
+
+That's another 23,230 SF, representing about $773k/year of rent.
+
+So from the rent-roll date through August 2027: 41,880 SF = 47.3% of the building rolls or has
+already technically expired. Add the existing 4,810 SF of vacancy and you have 46,690 SF / 52.8% of
+the building either vacant today or exposed to lease rollover through August 2027. That's the
+number I'd focus on, not 94.6% occupancy.
+
+
+Tenant concentration
+
+There isn't catastrophic single-tenant concentration, which is a positive. Largest tenants by
+building area:
+
+• Solara Health Diagnostics — 12,480 SF / 14.1%
+• Foundry Capital Advisors — 9,640 SF / 10.9%
+
+
+• Kestrel Analytics — 8,930 SF / 10.1%
+• Redline Logistics — 7,320 SF / 8.3%
+• Verity Legal — 6,980 SF / 7.9%
+
+Top 3 are roughly 35% of the property, but Solara, Foundry and Kestrel don't expire until 2028–
+2030, which gives you some durable income underneath the near-term rollover.
+
+
+One important spreadsheet problem
+
+The rent roll reports Total Annual Base Rent: $2,894,392.50 and Average Rent PSF: $34.58. I would
+not use either number as presented. The $2.894MM includes $151,545 of rent attributed to the two
+vacant suites: vacant Suite 120: $55,545, vacant Suite 215: $96,000. So actual in-place occupied
+rent is only $2,742,847.50/year and actual weighted-average occupied rent is approximately $32.77/
+SF, not $34.58/SF. The $34.58 figure appears to take rent including hypothetical vacancy rent and
+divide it by occupied SF. That's not a useful in-place rent calculation.
+
+
+My first underwriting read
+
+This isn't really a “95%-occupied stabilized office deal.” It looks more like a 95%-physically-
+occupied building with substantial embedded lease-up / renewal risk. The critical underwriting
+questions are therefore tenant retention, downtime, TI/LC and mark-to-market. In particular, I
+would want to know the status of Northbridge, Ashgrove, Pressed Cafe, and Bright Path immediately.
+
+If those four have already renewed on reasonable economics, the picture gets much better. If they
+haven't, you're effectively walking into a building with ~21% imminent rollover plus 5.4% existing
+vacancy, followed by another 26% of the building rolling over during 2027. That should heavily
+influence your Year 1–2 cash flow, reserves, debt sizing, and valuation.

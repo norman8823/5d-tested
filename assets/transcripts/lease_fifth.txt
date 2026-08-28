@@ -1,0 +1,192 @@
+Thought for 7s. Worked for 3m.
+
+Foundation Medicine Lease Abstract: Current Position Across All Amendments
+
+Lease: Foundation Medicine, Inc. (Tenant) / 150 Second Street, LLC (Landlord) Property: 150 Second
+Street, Cambridge, MA
+
+The abstract below reflects the current (as-amended) position on each key term. Where an amendment
+changed the original, the source amendment is noted. Terms not touched by any amendment remain as
+originally set.
+
+PARTIES
+
+                           CURRENT POSITION                                                                 SOURCE
+
+
+ Tenant                    Foundation Medicine, Inc., a Delaware corporation                                Original Lease
+
+ Landlord                  150 Second Street, LLC, a Delaware limited liability                             Original Lease
+                           company
+
+
+PREMISES
+
+                     ORIGINAL                             CURRENT POSITION                                      CHANGED BY
+
+
+ Rentable SF         61,591 RSF                           123,210 RSF (from 1 Jan 2023)                         Second Amendment (to 69,755
+                                                                                                                RSF); Third Amendment (to
+                                                                                                                123,210 RSF)
+
+ Description         Suite 101, entire 2nd                Expanded Premises: original premises                  2nd Amend added Expansion
+                     floor + portion of 1st               + Expansion Space (8,164 RSF on 1st                   Space; 3rd Amend added
+                     floor                                floor) + Bluebird Premises (53,455                    Bluebird Premises
+                                                          RSF implied)
+
+ Storage Space       Included per original                2,633 SF basement storage; 100% of                    Second Amendment (storage
+                     lease                                Storage Space and Shared Space                        increased); Third Amendment
+                                                                                                                (100% share)
+
+
+TERM      &   EXPIRATION
+
+                           ORIGINAL                               CURRENT POSITION                     CHANGED BY
+
+
+ Commencement Date         Earlier of Substantial                 Unchanged                            —
+                           Completion or 1 Sep 2013
+
+ Rent Commencement         Defined by formula (7th                February 12, 2014                    First Amendment
+ Date                      anniversary of RCD)
+
+ Expiration Date           28 Feb 2021 (formula-                  April 30, 2024                       First Amendment (confirmed Feb
+                           derived)                                                                    2021); Second Amendment (confirmed
+                                                                                                       Feb 2021); Third Amendment
+                                                                                                       (extended to 30 Apr 2024)
+
+
+Current Lease Expiration Date
+
+The contractual expiration date is April 30, 2024, as set by the Third Amendment.
+
+Extension Right: The Third Amendment preserved one five-year extension right from April 30, 2024,
+which would push expiration to April 30, 2029 if exercised. Under Article 28, notice had to be
+delivered no sooner than 15 months and no later than 12 months before expiry, meaning the exercise
+window ran from January 30, 2023 to April 30, 2023. As of today (August 26, 2026), that window has
+closed. You should confirm with the tenant or landlord whether the extension was exercised: if it
+was, the lease runs to April 30, 2029; if not, the lease expired April 30, 2024.
+
+BASE   RENT
+
+Original Lease rent schedule (61,591 RSF) was superseded in full by the Second Amendment and again
+by the Third Amendment. Current rent schedule (Third Amendment, Schedule 1) — the Third Amendment
+replaced the entire rent table. Key periods relevant to the current/recent term:
+
+ PERIOD                                                          RSF                   RATE ($/RSF/YR)                          MONTHLY RENT
+
+
+ Jan–Jun 2023                                            123,210                                         $78.83                      $809,393.57
+
+ May–Dec 2023                                            123,210                                         $81.20                      $833,675.37
+
+ Jan–Apr 2024                                            123,210                                         $81.20                      $833,675.37
+
+
+If the extension was exercised, rent for the Extension Term (May 2024 – April 2029) would be at
+Market Rate as determined under the Article 28 arbitration process, not a fixed schedule.
+
+FREE   RENT     /   RENT   ABATEMENT
+
+                                       CURRENT POSITION                                                           SOURCE
+
+
+ Original Premises abatement           $3,000,000 abatement from Lease Commencement Date +                        Confirmed/restated in
+                                       abatement on 5,000 RSF for 12 months post-RCD                              Second Amendment
+
+ Expansion Space abatement             6 months free rent (May–Oct 2014)                                          Second Amendment
+
+ Bluebird Premises abatement           ~$279,881.47/month for first 2 months post-Effective                       Third Amendment
+                                       Date
+
+
+TI   ALLOWANCE
+
+                                ORIGINAL                                       CURRENT POSITION                            CHANGED BY
+
+
+ Original Premises              $150/RSF ($9,238,650) + optional               Unchanged                                   —
+                                $20/RSF ($1,231,820)
+
+ Expansion Space                N/A                                            $125/RSF ($1,020,500)                       Second Amendment
+
+ Bluebird Premises              N/A                                            $2,500,000 (to be used within 24            Third Amendment
+                                                                               months of Effective Date)
+
+
+SECURITY      DEPOSIT      /   LETTER     OF   CREDIT
+
+                                ORIGINAL                                    CURRENT POSITION                               CHANGED BY
+
+
+ Amount                         $1,724,548.02 (LOC)                         $1,771,009 (LOC)                               Third Amendment
+
+ LOC Expiry                     Not specified in original                   No earlier than July 31, 2024                  Third Amendment
+
+ Issuing Bank                   Not specified                               Silicon Valley Bank (LOC No.                   Third Amendment
+                                                                            SVBSF008113)                                   (referenced)
+
+
+RENEWAL     /   EXTENSION         OPTIONS
+
+                                  ORIGINAL                                CURRENT POSITION                             CHANGED BY
+
+
+ Extension Right                  One 5-year option at Market             Preserved: one 5-year option                 Third Amendment
+                                  Rate                                    from April 30, 2024 (to April                confirmed/extended the
+                                                                          30, 2029)                                    option base date
+
+ Bluebird Extension               N/A                                     Extinguished                                 Third Amendment
+
+ Notice window                    12–15 months before expiry              Jan 30, 2023 – Apr 30, 2023                  Article 28 (unchanged)
+                                                                          (for the Apr 2024 expiry)
+
+
+PERMITTED       USE
+
+General office, R&D, laboratory and related uses. Unchanged across all amendments. The Third
+Amendment added a minimum laboratory allocation: at least 40% of total floor area must remain
+laboratory space.
+
+PARKING
+
+                        ORIGINAL                               CURRENT POSITION                                 CHANGED BY
+
+
+ Spaces                 40 garage + 21 surface (61             Up to 122 spaces (all garage +                   Second Amendment added 5
+                        total)                                 all north-side surface + east-                   garage + 3 surface; Third
+                                                               side surface)                                    Amendment expanded to 122
+                                                                                                                total
+
+
+OPERATING       EXPENSES
+
+Tenant's Share: 49.99% — unchanged across all amendments (note: this share will be practically
+affected by the expanded premises but the stated percentage was not formally amended in the
+documents reviewed).
+
+ASSIGNMENT        /    SUBLETTING
+
+Landlord consent required (not to be unreasonably withheld); affiliate transfers permitted without
+consent. Unchanged across all amendments.
+
+NOTABLE     NEW       RIGHTS     (AMENDMENTS          ONLY)
+
+ RIGHT                                                                                                     SOURCE
+
+
+ Generator connection right (gas pressure booster to base building generator,                              First Amendment
+ no charge)
+
+ Condenser units in penthouse screened area (no charge)                                                    First Amendment
+
+ Lobby area right (reception and conference use)                                                           Third Amendment
+
+ 100% of Storage Space and Shared Space                                                                    Third Amendment
+
+
+One flag to raise: the Third Amendment's Effective Date is not a fixed calendar date. It is tied to
+the date determined under Section 1 of the Assignment (the Bluebird Lease assignment to Foundation
+Medicine). You should confirm the actual Effective Date from the Assignment document, as it governs
+when the Bluebird Premises were added, when the rent abatement clock started, and when the TI
+Allowance 24-month window began.

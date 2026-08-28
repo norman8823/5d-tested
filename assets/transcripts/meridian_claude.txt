@@ -1,0 +1,40 @@
+Meridian Point Office Center — 4400 Meridian Point Pkwy, Bldg A. Rent roll as of 8/1/2026. 16
+suites across 5 floors, 88,510 RSF. 14 leased, 2 vacant (4,810 SF). 94.6% occupancy by area.
+
+Three problems with the stated totals before anything else:
+
+1. Vacant suites carry rent in the total. Suite 120 (1,610 SF) shows $55,545 and Suite 215 (3,200
+   SF) shows $96,000 — at exactly $34.50 and $30.00/SF, i.e. pro-forma market rents, not contract
+   rent. The $2,894,393 “Total Annual Base Rent” is gross potential rent, not in-place. Actual in-
+   place: $2,742,848 ($228,571/mo). Phantom rent inflating the total: $151,545 (5.2%).
+2. Average rent PSF is overstated. The sheet says $34.58 (total including vacant rent ÷ occupied SF
+   — mixing numerator and denominator). Correct in-place average is $32.77/SF, ~5.5% lower.
+3. Two leases are past expiry but still coded “Leased.”
+
+ SUITE            TENANT                                                                 RSF       LEASE END              RENT
+
+
+ 210              Northbridge Consulting                                               5,440       3/31/2026           $179,520
+
+ 420              Ashgrove Insurance                                                   5,580       5/31/2026           $188,325
+
+
+Both expired before the 8/1 as-of date. Either holdover, renewed-but-not-updated, or stale data.
+That's 11,020 SF (12.4%) with unverified status.
+
+Near-term rollover on top of that: Pressed Cafe (1,380 SF) expires 8/31/26 — 30 days out. Bright
+Path Pediatrics (6,250 SF) expires 9/30/26. Combined expired-or-expiring-within-90-days: 18,650 SF,
+21.1% of the building, $555,320 of rent. Add the 4,810 SF already vacant and roughly a quarter of
+the asset is unresolved inside a quarter.
+
+Concentration: Solara Health Diagnostics is 12,480 SF (14.1% of RSF, 13.5% of in-place rent), lease
+through 10/2028. Top three tenants (Solara, Foundry Capital, Kestrel Analytics) = 35.1% of RSF, all
+with 2028–2030 expirations. Duration is concentrated in the same names as the exposure.
+
+One tell worth noting: every lease carries an identical 3.00% escalation and every rent PSF lands
+on a clean quarter-dollar. Real rolls don't look like that. If this came from a broker or a model
+rather than the property management system, treat the rent figures as indicative and pull the
+actual leases before underwriting.
+
+Want me to reconcile this against actual lease abstracts, or build the rollover schedule out to a
+full expiration ladder?

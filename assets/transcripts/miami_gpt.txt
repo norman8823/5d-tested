@@ -1,0 +1,156 @@
+My first read is that this is not really a 48-unit multifamily acquisition. It is a covered-land /
+redevelopment optionality deal with old multifamily providing carry while you wait. The existing
+income matters, but the investment thesis lives or dies on what you can eventually build and what
+you have to pay for that optionality. I would not start a full underwriting off the C&W pro forma
+yet. There are several things in the OM that need to be reconciled first.
+
+
+The deal in 60 seconds
+
+ ITEM                                   FIRST LOOK
+
+
+ Sites                                  Two separate assemblages on N. Miami Ave
+
+ Total land                             75,379 SF / 1.73 acres
+
+ Assemblage 1 — 77th                    55,299 SF; 31 MF units + SFR + vacant lot; T5-R
+
+ Assemblage 2 — 55th                    20,080 SF; 17 MF units; T4-R
+
+ Multifamily                            48 units, mostly tiny studios/1BRs
+
+ MF occupancy                           44/48 = 92% as of Feb. 2026
+
+ Vintage                                1952 / 1965
+
+ MF stated rent                         ~$69,969/month
+
+ Broker PF NOI                          $535,381, excluding SFR and vacant lot
+
+ Development story                      By-right + potential Live Local/upzoning
+
+ Asking price                           Not included in the OM that I can find
+
+
+The two sites are materially different and should be underwritten separately first, then combined.
+The 77th Street site has 55,299 SF; the smaller 55th Street site has only 20,080 SF.
+
+
+What jumps out at me
+
+The rent roll page has an internal inconsistency. This is the first thing I'd resolve. The OM says
+there are 30 studios, of which only 26 are occupied. Yet it shows the exact same $41,019 monthly
+rent under both “market rent” and “lease rent” for the studios. The total “lease rent” of $69,969
+also equals the full 48-unit market rent even though only 44 units are occupied. In other words,
+$69,969 is not actual occupied rent. Using their stated average rents, the 44 occupied units
+generate roughly $64.5k/month, before delinquencies or concessions. The four vacant studios account
+for about $5.5k/month. So I want the actual current rent roll, not this summary.
+
+C&W's $535k NOI is already a forward-looking pro forma, not in-place NOI. Page 12 shows $69,969/
+month of market rent, or about $839,628 annualized. Page 14 suddenly starts scheduled market rent
+at $881,612 — exactly 5% higher. It then assumes only 5% vacancy versus the current 8% vacancy.
+That's important. There isn't some huge embedded loss-to-lease here: the OM itself says 0% loss-to-
+lease. Their first-year case is effectively rent growth + lease-up, not harvesting below-market
+leases.
+
+The local rent comps support a little rent growth, but not some enormous mark-to-market. The nearby
+older-property comp set averages about $1,440 for studios and $1,642 for 1BRs, versus subject rents
+of $1,367 and $1,585. That's only roughly 5.3% studio upside and 3.6% 1BR upside in absolute rent.
+
+
+And because the subject units are extremely small — roughly 401 SF studios and 520 SF 1BRs — the
+subject is already at $3.41/SF for studios and $3.05/SF for 1BRs. So don't be seduced by the newer
+institutional comps on page 30. Those are substantially newer, larger, amenitized properties.
+
+The development story is much less clear than the renderings make it look. The OM shows flashy 10+
+story conceptual renderings titled “Renderings for Upzoning Scenario.” They are not a by-right
+development plan. The zoning page says T4-R/T5-R, 65 DU/acre, up to five stories and up to 80% lot
+coverage. Using the OM's own 65 DU/acre assumption across the 1.73 acres gets you only about 112
+units by right. Compare that with the existing 48 MF units + 1 SFR = 49 housing units. You're
+demolishing 49 units to create roughly 112 — only about 63 net additional units before considering
+parking, setbacks, circulation, efficiency, etc. More importantly, I would independently verify
+that 65 DU/acre number for each zoning district. The table appears to collapse T4-R and T5-R into
+one set of development metrics, which is exactly the sort of broker shorthand I would not put into
+an acquisition model without a zoning analysis.
+
+Live Local is currently upside, not base case. There's an obvious issue inside the OM itself: the
+properties are described as T4-R and T5-R residential zoning, while the Live Local discussion says
+qualifying uses are permitted on land in commercial, industrial or mixed-use zones. The OM
+repeatedly hedges this by saying the properties “may” qualify and that eligibility is subject to
+requirements. I would put zero incremental value on Live Local until land-use counsel gives you a
+parcel-specific opinion covering eligibility, affordable set-aside, duration, FAR, height, parking
+and the actual achievable unit count. And ignore the “up to 1,000 DU/acre” headline until you have
+an architect's test fit. That number is a statutory maximum concept, not an economically buildable
+yield.
+
+The expense underwriting needs real backup. C&W uses $145,910 taxes, only $28,800 insurance,
+$28,800 R&M, $9,600 turnover and $12,000 reserves, resulting in $535k NOI. On 60–70-year-old Miami
+buildings, I'd specifically stress insurance, taxes after sale, repairs and deferred capex. $28,800
+insurance is only $600/unit/year. I wouldn't put that number in a model without the current
+policies, wind/flood coverage, deductibles, claims history and a replacement quote. Taxes need to
+be reset to your purchase-price basis, not grown from the seller's current tax bill. Also, $62,700
+of “other income” appears in the pro forma with no explanation — about $109/unit/month. That's
+material. I want to know exactly what it is and see trailing collections.
+
+The vacant lot's “$3,000/month rent” is not actual income. The OM expressly says the ~6,000 SF
+vacant lot is “assumed to rent for $3,000/month.” The SFR, by contrast, is actually occupied at
+$2,500/month. I'd put the lot at $0 until someone produces a lease or credible parking/storage rent
+comps. C&W also excludes both the SFR and vacant lot from its $535k multifamily NOI, so you'll need
+to build the total property cash flow yourself.
+
+There is a parcel/address reconciliation problem on the 77th Street assemblage. The official
+address list on page 10 names 31 NW 77th, 7700/7720 N Miami Ave, 20 NW 78th and 16 NW 78th. But the
+unit breakdown also identifies 30 NW 78th and 32 NW 78th as separate 1BR and 2BR units, and those
+aren't included in that address list. That may be harmless — perhaps they're buildings/addresses on
+a common tax parcel — but for an assemblage it matters enormously. I want the complete folio
+schedule, survey and legal descriptions before attributing any land value.
+
+
+How I would frame the underwriting
+
+I would run three completely separate cases.
+
+• Case A — As-is income. Actual rent roll, actual 92% occupancy, T12 expenses, reassessed taxes,
+  real insurance quote, realistic recurring capex. No Live Local. No assumed lot income. This tells
+  you what your carry looks like if redevelopment takes much longer than expected.
+• Case B — By-right covered land. Operate for perhaps several years, then demolish and develop
+  whatever an architect proves you can build under existing zoning. The acquisition metric becomes
+  $/land SF and $/buildable unit, not merely cap rate.
+
+
+• Case C — Live Local/upzoning. Treat this as option value initially. Only turn it into the base
+  case after zoning counsel + architect confirm entitlement and yield.
+
+The 77th Street and 55th Street sites should also have separate land residuals. On the OM's own
+density assumption, 77th gives roughly 83 by-right units on 1.27 acres, while 55th gives only about
+30 units on its actual 20,080 SF / 0.46 acres. The smaller assemblage already has 17 units, so its
+by-right redevelopment delta isn't particularly dramatic.
+
+
+My five “don't waste time underwriting until I have these” requests
+
+I would ask the broker immediately for the pricing guidance/bid expectations; current detailed rent
+roll and T12/T24; parcel/folio/title/survey schedule; current tax bills and insurance policies/loss
+runs; and any zoning/Live Local memo or architect test fit. Also request leases, delinquency
+report, utility reimbursements/other-income schedule, capex history, open permits/code violations,
+roof/HVAC/plumbing/electrical information and environmental material.
+
+One more issue: the market section is not enough to price the land. The OM gives plenty of rent
+comps and development-pipeline marketing, but I don't see an actual land-sale or multifamily-sale
+comp analysis. The local rent table itself is useful, but the broader submarket data is still based
+on 2024 rents and occupancy, despite this being a 2026 OM.
+
+
+My initial read
+
+Potentially interesting, but very price dependent. The attractive part is that you have meaningful
+existing income on 1.73 acres while preserving redevelopment optionality. The thing I dislike is
+that the OM is trying to make three stories simultaneously — stabilized multifamily, by-right
+redevelopment and Live Local/high-rise upside — without giving enough detail to actually prove any
+of them. The two biggest potential traps are overpaying for Live Local density that isn't actually
+achievable and capitalizing C&W's $535k pro forma NOI as though it were current NOI.
+
+If you send me the asking price or broker guidance, I can do the next screening pass and tell you
+very quickly whether this is even worth building a full model for — cap rate, $/unit, $/land SF, $/
+by-right unit and implied land residual.

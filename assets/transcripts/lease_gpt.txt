@@ -1,0 +1,38 @@
+The current contractual lease expiration date is April 30, 2024, subject to earlier termination
+rights under the lease. That date was established by the Third Amendment to Lease dated September
+30, 2016, which expressly extended the FMI Lease term through April 30, 2024.
+
+The progression is:
+
+
+ DOCUMENT                LEASE EXPIRATION POSITION
+
+
+ Original Lease          The original lease contemplated a 95-month Base Term, with the actual expiration
+                         dependent on the Lease Commencement Date.
+
+ First Amendment         Fixed the Rent Commencement Date at February 12, 2014 and expressly established the
+                         Base Term expiration as February 28, 2021.
+
+ Second Amendment        No change to expiration. It added the expansion space and confirmed that the entire
+                         Premises, including the expansion, would expire February 28, 2021.
+
+ Third Amendment         Changed the expiration date from February 28, 2021 to April 30, 2024.
+
+
+There is also a remaining extension option. The Third Amendment states that Tenant continues to
+have one right to extend the lease for one additional five-year period after April 30, 2024, under
+Article 28 of the original lease. If validly exercised, that would take the term through April 30,
+2029; rent during that extension is Market Rate with 3% annual increases.
+
+So for underwriting purposes I would enter:
+
+• Lease Expiration: 4/30/2024
+• Renewal Option: 1 × 5 years, through 4/30/2029 if exercised
+• Expiration last modified by: Third Amendment (9/30/2016)
+
+One important caveat: the Third Amendment was conditioned on the Bluebird assignment becoming
+effective; its operative provisions state they apply as of the Assignment's “Effective Date.” Based
+on the lease package you provided, I would treat 4/30/2024 as the current stated expiration unless
+there is evidence elsewhere that the assignment was terminated or the Third Amendment never became
+effective.
