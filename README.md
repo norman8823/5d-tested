@@ -1,6 +1,6 @@
 # Fifth Dimension, Tested — interactive site
 
-Static site; no build step required.
+The project compares Fifth Dimension Solo, Claude Opus 5, and GPT Sol 5.6 across several commercial real estate document-analysis tasks using the same source materials and prompts.
 
 ## Preview locally
 
